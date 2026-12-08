@@ -1,0 +1,20 @@
+
+.page-container {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  padding: 24px;
+}
+
+@media (max-width: 768px) {
+  .page-container {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-container {
+    padding: 14px;
+  }
+}

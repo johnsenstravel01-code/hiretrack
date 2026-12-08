@@ -1,0 +1,119 @@
+
+.application-row {
+  transition: background 0.2s ease;
+}
+
+.application-row:hover {
+  background: var(--bg-primary);
+}
+
+.company-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 180px;
+}
+
+.company-logo {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #e0e7ff;
+  color: #4338ca;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.company-info h3 {
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.company-info p {
+  margin-top: 5px;
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.application-status {
+  padding: 7px 10px;
+  border: none;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 650;
+  outline: none;
+  cursor: pointer;
+}
+
+.status-applied {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.status-interview {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-rejected {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.status-selected {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.applied-date {
+  color: var(--text-secondary);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.job-link {
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.job-link:hover {
+  text-decoration: underline;
+}
+
+.no-link {
+  color: var(--text-secondary);
+}
+
+.application-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.application-actions button {
+  padding: 7px 10px;
+  border-radius: 7px;
+  font-size: 11px;
+}
+
+.application-actions .delete-button {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+@media (max-width: 600px) {
+  .company-logo {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+  }
+}

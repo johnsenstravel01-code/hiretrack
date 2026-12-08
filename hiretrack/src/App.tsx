@@ -1,39 +1,33 @@
-import './App.css'
-export function App() {
+
+import { useState } from "react";
+
+import DashboardPage from "./pages/DashboardPage";
+import Sidebar from "./components/layouts/Sidebar";
+import Header from "./components/layouts/Header";
+
+import "./index.css";
+
+export default function App() {
+  const [theme, setTheme] = useState<"light" | "dark">("light");
+
+  const toggleTheme = () => {
+    setTheme((current) =>
+      current === "light" ? "dark" : "light"
+    );
+  };
 
   return (
-    <>
-      <div>
-        <header>
-          <h1>HireTrack</h1>
-          <p>Manage your job Appliction in one place..</p>
-        </header>
-        <main className='dashboard'>
-          <div className='welcome'>
-            <h2>Welcome back, Jugesh!</h2>
-            <p>Here is your job search overview.</p>
-          </div>
-          <button className='add-btn'>
-            + Add Appliction
-          </button>
-          <div className='stats'>
-            <div className='card'>
-              <h3>Total Appliction</h3>
-              <h2>0</h2>
-            </div>
-            <div className='card'>
-              <h3>Interviews</h3>
-              <h2>0</h2>
-            </div>
-            <div className='card'>
-              <h3>Offers</h3>
-              <h2>0</h2>
-            </div>
-          </div>
-        </main>
-      </div>
-    </>
-  )
-}
+    <div className="app" data-theme={theme}>
+      <Sidebar />
 
-export default App
+      <div className="app-main">
+        <Header
+          theme={theme}
+          onToggleTheme={toggleTheme}
+        />
+
+        <DashboardPage />
+      </div>
+    </div>
+  );
+}
